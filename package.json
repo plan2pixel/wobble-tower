@@ -1,0 +1,20 @@
+{
+  "name": "wobble-tower",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Drop odd-shaped blocks from a swinging crane and build the tallest tower you can. Made for Tinkerbin.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
+  },
+  "dependencies": {
+    "planck": "^1.4.2"
+  }
+}
